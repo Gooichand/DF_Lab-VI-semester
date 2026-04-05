@@ -1,0 +1,14 @@
+# Compiled Java class files
+*.class
+
+# Generated output folders (created when scripts run)
+recovered_files/
+android_extracted/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
